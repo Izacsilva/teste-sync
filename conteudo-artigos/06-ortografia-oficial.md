@@ -1,233 +1,145 @@
 # Ortografia Oficial
 
-**Disciplina:** Português
-**Questões:** 5
+**Disciplina:** Língua Portuguesa
+**Questões:** 10
 **Concurso:** Porto Calvo - Agente Comunitário de Saúde
 
 ---
 
-## Conteúdo
+## O que é Ortografia?
 
-### O Acordo Ortográfico
+Ortografia vem do grego "orthos" (correto) e "graphia" (escrita). É a parte da gramática dedicada a **estudar a escrita correta** das palavras.
 
-O Acordo Ortográfico da Língua Portuguesa entrou em vigor no Brasil em 2009 (Lei nº 11.605) e underwent implementation gradual, com período de transição até 2016. Trata-se de uma tentativa de unificar a ortografia entre os países lusófonos.
+### Alfabeto
+O alfabeto é formado por **26 letras**:
+- 5 vogais: A, E, I, O, U
+- 21 consoantes: B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z
 
-### Letras e Fonemas Problemáticos
-
----
-
-## 1. Vogais
-
-### "E" e "I" (Antes de Consoantes)
-
-| Regra | Palavras com "E" | Palavras com "I" |
-|-------|-----------------|------------------|
-| Verbos terminados em -ender/-endir | Defender, entender, vender | Abrir, cobrir, decidir |
-| -enso/-ensa | Frequenso, imenso | - |
-| Nomes terminados em -ência | Essência, paciência | - |
-| Verbos em -entir/-entar | Sentir, presentear, mentir | - |
-| Advérbios em -ente/-entemente | Realmente, simplesmente | - |
-
-### Observações Importantes
-
-**Palavras com "I":**
-- Crime,钻minho, limite, slim, timbre, imigrar
-- Hábito, tráfico, jiboia, Tibério
-- Cingapura, Friburgo, Filipe, Filipe
-
-**Palavras com "E":**
-- Embaixo, embole, embevecer, embeber
-- Encargo,encarnar, encontro, encruar
-- Entrega, entremear, entrever
-- Serteza, cerzir,瑟gundo,cerração
+**Atenção:** Após o Novo Acordo Ortográfico, as letras K, W e Y foram incluídas oficialmente. Uso:
+- Nomes próprios estrangeiros: Kelvin, Washington
+- Abreviações internacionais: kg, km, W
+- Estrangeirismos: sketch, show
 
 ---
 
-## 2. Consoantes
+## Uso dos Porquês
 
-### "S" e "Ç"
-
-**Palavras com "Ç":**
-- Aceita, aço, açougue, aflição, almoço
-- Baixo, balança, barra, cabeça, caça
-- Cego, cenoura, cigarro,出来了
-- Dança, desconto, desejo, diferença
-
-**Palavras com "SS" (origem latina):**
-- Assegurar, assessing, bênção, confissão
-- Discussão, expressão, missa, pa上
-- Precesso,profissão, sucessão
-
-**Palavras com "S" (formação brasileira):**
-- Asa, besouro, caśa, cousa (arcaico), lãosesoura
-- Lusitano, Mesa, Moxos, Nusa
-- Presado, rasa,osa, sisa
-
-### "S" Intervocálico
-
-| Som de "S" entre vogais | Origem latina (SS) | Outras origens (S) |
-|-------------------------|-------------------|-------------------|
-| Asa | Assucar → Açúcar | Asa |
-| Casa | Cassa → Caixa | Casa |
-| Lãosesoura | Passagem | LSesoura |
-| Presado | Pressa | Presado |
-
-### "X" e "CH"
-
-**Palavras com "X":**
-- Afrexím, box, caixote, camprax, coxinilho
-- Dextro, enxada, enxame, enxaqueca
-- Extinguir, falanstério, feixe, frouxo
-- Galinheiro, Graxaim,imex, lastro, lixo, loucura, Luxuemburgo
-
-**Palavras com "CH":**
-- Achar, anchova, atarrachar, bochecha, brocha
--Cacheiro, cadeira, chalé,通道, chave
-- Chimpanzé,chocolate,chuva, chute,coche,cachorro
-- Tocha, tchau, rachão
-
-### "J" e "G"
-
-**Palavras com "J":**
-- Beijo, berinjela, cereja, ejetar, janta,jejum
-- Laje, major, ojeriza, pegaja, protetorajante
-- Receita, rijeza,trajetória
-
-**Palavras com "G":**
-- Agile, algema, algazarra, bege, bege, dragão
-- Efígie, frágil,げて, gêngiva, gesto, higiene
-- page, monge,origem,ogre,relâmpago
-
-### "O" e "U" (Verbos)
-
-| Verbos com "O" | Verbos com "U" |
-|----------------|----------------|
-| Arguir | Verbos em -gir |
-| Influir | Requerer,构件 |
-| Instituir | - |
-| Delinquir | - |
+| Forma | Significado | Exemplo |
+|-------|-------------|---------|
+| **Por que** | Pergunta (separado) | Por que você saiu? |
+| **Porque** | Causa/Resposta | Gosto de estudar porque é importante |
+| **Por quê** | Final de frase (com acento) | Você saiu por quê? |
+| **Porquê** | Substantivo (nome) | Esse é o porquê de tudo |
 
 ---
 
-## 3. Ditongos e Hiatos
-
-### Palavras com "EI" (ditongo crescente)
-
-- Coisa, desleixado,害人,preguiça, rainha
-- Feirante, teimoso, recebimento
-
-### Palavras com "IE" (hiato)
-
-- Ciência, paciência, pacienciente
-- Diferente, natureza,ampère
-
-### Hiatos "IO" e "IA"
-
-| "IO" | "IA" |
-|------|------|
-| Gosto, bênção, pontiagudo | Ciência, paciência |
-| Tísico, vício, biósfera | Notícia, superfície |
-
----
-
-## 4. Palavras Homônimas (Cobradas em Provas)
+## Mal ou Mau?
 
 | Palavra | Significado | Exemplo |
-|---------|-------------|----------|
-| Concertar (concert) | Combinar, harmonizar | Concertar o relógio |
-| Consertar (consertar) | Reparar | Consertar o carro |
-| Cospesc | Olhar de soslaio | - |
-| Ocular | Relativo aos olhos | Visão ocular |
-| Prevenido | Que se antecipou | Estar prevenido |
-| Prevenido | Que tem medo | Pessoa prevenida |
-| comprimento | Extensão | O comprimento da rua |
-| Cumprimento | Saúdo, saudação | “Meus cumprimentos.” |
-|弘る | Demonstrar | O professor requereu |
-| Requerer | Exigir, pedir | Requerer atenção |
-| Triz | Fragmento,一点点 | “Nem um triz.” |
-| Tris | Três | - |
-| Descriminar | inocentar | Descriminar o réu |
-| Discriminar | Diferençar | Discriminar pessoas |
-| Estrato | Camada, nível social | Estrato social |
-| Extrato | Trecho, resumo | Extrato bancário |
-| Flanela | Tecido de lã | - |
-| Pelanica | Pelanca pequeña | - |
+|---------|-------------|---------|
+| **Mau** | Oposto de bom | Ele é um mau exemplo |
+| **Mal** | Oposto de bem | Chegou mal à festa |
+
+**Dica:** Substitua por "bom" ou "bem":
+- Se fizer sentido com "bom" → use **MAU**
+- Se fizer sentido com "bem" → use **MAL**
 
 ---
 
-## 5. Regras do Novo Acordo
+## Palavras Homônimas e Parônimas
 
-### Letras Abolidas (não mais usadas)
+### Homônimas
+Mesma pronúncia, significados diferentes:
+- **Conseco** (consertar) × **Concerto** (música)
+- **Censo** (recenseamento) × **Senso** (bom senso)
+- **Copa** (taça) × **Coup** (golpe)
 
-- **Substantivos terminados em "-co"**:jeca,iptnego → atestado,inhaca
-- **Palavras com "pt"**:ptialina,egípcio,opção→egipte,otim
-- **Paroxítonas com "i" tônico**:bandeixa,coitado,ideial→bandeja,coitado,ideal
-
-### Trema (Ü)
-
-Agora só permanece em nomes próprios de origem estrangeira:
-- Hüsker Dü (banda)
-- Müller (sobrenome)
-
----
-
-## 6. Regras de Acentuação
-
-### Regras Gerais
-
-**Oxítonas terminadas em:**
-- A(s), E(s), O(s) → Não acentuadas: pá, pé, pó, sofá
-- I(s), U(s) → Acentuadas: açaí, vatapá, pernam buê
-
-**Paroxítonas:**
-- Terminadas em ditongo → Acentuadas: água, história, nível
-- Terminadas em S, N, R, X, PS → Acentuadas: médicos, híndice, cadáver, xérox, fórceps
-
-**Proparoxítonas:**
-- Todas são acentuadas: lâmpada, rápido, médica
-
-### Monossilabos Tônicos
-
-- Pó, mês,大桥, céu, som, flor, dragão, Não, Dor
-- **Exceções (não acentuadas)**: foi, deu, dou, si
-
-### Formas Verbais
-
-- Pôr (verbo) ≠ Por (preposição)
-- Pôde (pretérito) ≠ Pode (presente)
-- Fomos (pretérito) ≠ Fomos (futó)
+### Parônimas
+Pronúncia e grafia semelhantes, significados diferentes:
+- **Deferir** (acatar) × **Diferir** (adiar)
+- **Tráfico** (comércio ilegal) × **Tráfego** (trânsito)
+- **Flagrante** (evidente) × **Fragrante** (perfumado)
 
 ---
 
-## Quadro Resumo de Dúvidas Frequentes
+## Reforma Ortográfica - Principais Mudanças
 
-| Errado | Correto | Observação |
-|--------|---------|------------|
-| Exceção | Exceção | Com "c" |
-| Acesso | Acesso | Com "ss" |
-| Cacto | Cacto | Com "c" |
-| Assento | Assento | Com "ss" |
-| Bigata | Bigata | Com "g" |
-| Pejediz | Pegajoso | Com "g" |
-| Mexer | Mexer | Com "x" |
-| Enxerto | Enxerto | Com "x" |
-| Enxame | Enxame | Com "x" |
-| Chinela | Chinela | Com "ch" |
+### Palavras que perderam o acento:
+- Ditongos abertos EI e OI em paroxítonas: colmeia, boia, ideia
+- Vogais I e U tônicas em paroxítonas: feiura, bocaiuva
+- Formas verbais com EEM: leem, veem, creem
 
-### Dicas para Provas
+### Mantiveram o acento:
+- Paroxítonas com outros ditongos
+- Palavras proparoxítonas
+- Oxítonas terminadas em ditongo
 
-1. **Substituição**: Troque a palavra duvidosa por outra deknown grafia.
-   - Dúvida: "def__r" → "defender" funciona com "d"?
-   - Dúvida: "det___minar" → "determinar" funciona com "r"?
+---
 
-2. **Origem**: Pergunte se a palavra tem origem latina (geralmente "ss") ou é formed no Brasil ("s").
+## Grafia de Palavras Comuns
 
-3. **Contexto**: O significado da frase pode ajudar a distinguir palavras homônimas.
+### Antes de P e B: uso do M
+- Campo, tambor, nuvem,ombro, invólucro
+-Exceto: inhambu, umbu,umbo
 
-4. **Hábito**: Palavras muito usadas em concursos: açougue, косselho, paciência, privilégio.
+### Palavras com S ou SS
+- Assobio, assuntar, bissexto, promessa
+- Gosto, fusível, Lusitana
+
+### Palavras com Ç
+- Afetu, peço, muçarela, açougue, feição
+
+### Palavras com X ou CH
+- Xuxu, xale, bruxa, chave, chimarrão
+- Enxada, xingar,河口(hekou),河口
+- Exceptions: under, hobby
+
+---
+
+## hífen - Regras Principais
+
+### Usa-se hífen:
+- Prefixos iguais: anti-inflamatório, ultra-violeta
+- Prefixos terminados em r ou b: auto-escola, infravermelho
+- Depois de "mega" e "inter": mega-hertz, inter-regional
+-Com "ex": ex-diretor, ex-presidente
+
+### Não se usa hífen:
+- Prefixos terminados em vogal (exceto "mega-", "inter-"): antiaéreo, extrajudicial
+- Depois de "semi" e "semi": semicírculo, autoescola
+-Com "grão": grão-duque, grão-mestre
+
+---
+
+## Questões de Concurso Resolvidas
+
+**Questão 1 (FGV):** Assinale a frase com erro de grafia:
+- (A) A seção em que trabalho é a mais procurada
+- (B) A adolescência é uma fase difícil
+- (C) Essas coisas nunca passam despercebidas
+- (D) Nunca mais vi aqueles facínoras
+- **(E) Chegaram as encomendas atravez do correio**
+
+**Resposta: E** - O correto é "**através**" com "s" e acento.
+
+**Questão 2 (VUNESP):** Todas corretas:
+- **(D) Não se considera privilégio o bônus, já que é concessão por mérito**
+
+**Resposta: D** - Todas as outras tinham erros de grafia.
+
+---
+
+## Técnicas para Dominá-la Ortografia
+
+1. **Diário de Palavras Problemáticas**: Anote palavras que você erra com definição e frase
+2. **Blocos Fonológicos**: Divida palavras complexas: "intermitente" = inter-mi-ten-te
+3. **Repetição Espaçada**: Use flashcards com Anki ou Quizlet
+4. **Sufixos e Prefixos**: Memorize padrões: -eja, -elo, -ário
 
 ---
 
 ## Referências
 
-**Fonte:** https://www.politize.com.br/portugues-para-concursos/ortografia-oficial/
+**Fonte:** [EnConcursos - Ortografia Oficial para Concursos](https://www.enconcursos.com.br/artigos/ortografia-oficial-para-concursos/)
+
+**Autora:** Janaina Moreira - Professora e redatora educacional
