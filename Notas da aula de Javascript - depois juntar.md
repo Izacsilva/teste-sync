@@ -3,4 +3,4 @@
 - se referencia um arquivo através da tag `<script>`
 
 ## Aula Variáveis
-No javascript utilizamos palavras chaves para criar
+- No javascript utilizamos palavras chaves para criar variáveis, as palavras chaves são: var, let, const.
