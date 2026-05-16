@@ -225,6 +225,9 @@
   },
   "active": "0731357dc462ef60",
   "lastOpenFiles": [
+    "scripts/create_trello_study_board.py",
+    "scripts",
+    "trello-estudos-acs.json",
     "Sistema-de-Estudos-ACS.md",
     "Modelo-Trello-ACS.md",
     "Organização do Estudo.md",
@@ -250,7 +253,6 @@
     "conteudo-artigos/49-vigilancia-sanitaria.md",
     "conteudo-artigos/48-vigilancia-epidemiologica.md",
     "conteudo-artigos/32-visita-domiciliar.md",
-    "conteudo-artigos/47-rede-atencao-saude.md",
     "conteudo-artigos"
   ]
 }
