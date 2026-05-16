@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cronograma Semanal Impresso - ACS</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #667085;
+      --line: #cfd6e4;
+      --soft: #f5f7fb;
+      --paper: #ffffff;
+      --brand: #1f6f54;
+      --portugues: #23784f;
+      --informatica: #9b7400;
+      --logico: #b4312a;
+      --profissionais: #be6b08;
+      --sus: #7d46a5;
+    }
+
+    @page {
+      size: A4 landscape;
+      margin: 10mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #e8edf5;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      line-height: 1.35;
+    }
+
+    .page {
+      width: 277mm;
+      min-height: 190mm;
+      margin: 16px auto;
+      padding: 10mm;
+      background: var(--paper);
+      box-shadow: 0 10px 28px rgba(20, 30, 45, 0.18);
+      page-break-after: always;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 1.2fr 1.8fr;
+      gap: 10px;
+      align-items: end;
+      border-bottom: 3px solid var(--brand);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.05;
+    }
+
+    h2 {
+      font-size: 15px;
+      color: var(--brand);
+    }
+
+    h3 {
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .field {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 24px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 4px 7px;
+    }
+
+    .field strong {
+      white-space: nowrap;
+    }
+
+    .blank {
+      flex: 1;
+      border-bottom: 1px solid #8d99aa;
+      min-height: 12px;
+    }
+
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      background: var(--soft);
+      border-bottom: 1px solid var(--line);
+      font-weight: 700;
+    }
+
+    .routine {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      padding: 8px;
+    }
+
+    .routine-item {
+      min-height: 48px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 6px;
+      background: #fff;
+    }
+
+    .routine-item b {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .tag {
+      display: inline-block;
+      border-radius: 4px;
+      padding: 2px 5px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 9px;
+      white-space: nowrap;
+    }
+
+    .tag.portugues { background: var(--portugues); }
+    .tag.informatica { background: var(--informatica); }
+    .tag.logico { background: var(--logico); }
+    .tag.profissionais { background: var(--profissionais); }
+    .tag.sus { background: var(--sus); }
+    .tag.neutral { background: #475467; }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .day-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      break-inside: avoid;
+    }
+
+    .day-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 8px;
+      background: #edf7f2;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .day-head strong {
+      font-size: 13px;
+    }
+
+    .day-body {
+      padding: 7px 8px;
+    }
+
+    .study-block {
+      padding-bottom: 7px;
+      margin-bottom: 7px;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .study-block:last-of-type {
+      border-bottom: 0;
+      margin-bottom: 6px;
+    }
+
+    .study-top {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 4px;
+      min-height: 16px;
+    }
+
+    .label {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .file {
+      display: block;
+      margin-top: 3px;
+      color: #344054;
+      font-size: 9.5px;
+      overflow-wrap: anywhere;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 4px 5px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--soft);
+      font-size: 10px;
+    }
+
+    .metric-table td:first-child {
+      width: 42%;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .write-line {
+      min-height: 14px;
+    }
+
+    .wide-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 9px;
+      margin-top: 9px;
+    }
+
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 9px;
+    }
+
+    .note-box {
+      min-height: 105px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 7px;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          #fff 0,
+          #fff 17px,
+          #d9e0eb 18px
+        );
+    }
+
+    .note-box h3 {
+      background: #fff;
+      display: inline-block;
+      padding-right: 6px;
+    }
+
+    .check-row {
+      display: grid;
+      grid-template-columns: 14px 1fr;
+      gap: 5px;
+      align-items: start;
+      margin-top: 5px;
+    }
+
+    .box {
+      width: 11px;
+      height: 11px;
+      margin-top: 2px;
+      border: 1.5px solid #667085;
+      border-radius: 2px;
+    }
+
+    .score-table th,
+    .score-table td {
+      text-align: center;
+    }
+
+    .score-table th:first-child,
+    .score-table td:first-child {
+      text-align: left;
+    }
+
+    .footer-note {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 10px;
+      text-align: right;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <h1>Cronograma Semanal ACS</h1>
+        <p class="subtitle">Porto Calvo - rotina impressa para execução, revisão e controle de desempenho.</p>
+      </div>
+      <div class="fields">
+        <div class="field"><strong>Semana:</strong><span class="blank"></span></div>
+        <div class="field"><strong>Meta:</strong><span class="blank"></span></div>
+        <div class="field"><strong>Início:</strong><span class="blank"></span></div>
+        <div class="field"><strong>Fim:</strong><span class="blank"></span></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-title">
+        <span>Rotina padrão de 3 horas</span>
+        <span>Teoria curta + caderno + questões + revisão</span>
+      </div>
+      <div class="routine">
+        <div class="routine-item"><b>10 min</b>Revisão rápida do dia anterior</div>
+        <div class="routine-item"><b>1h20</b>Disciplina 1: teoria, anotações e 10 questões</div>
+        <div class="routine-item"><b>10 min</b>Pausa total</div>
+        <div class="routine-item"><b>1h10</b>Disciplina 2: teoria, anotações e 10 questões</div>
+        <div class="routine-item"><b>10 min</b>Marcar erros, pendências e revisões</div>
+      </div>
+    </section>
+
+    <section class="days-grid">
+      <article class="day-card">
+        <div class="day-head"><strong>Segunda-feira</strong><span class="tag profissionais">Profissionais</span></div>
+        <div class="day-body">
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 1</span><span class="tag profissionais">Conhecimentos Profissionais</span></div>
+            <div><span class="label">Assunto:</span> Cadastro de famílias + visitas domiciliares</div>
+            <span class="file">conteudo-artigos/32-visita-domiciliar.md</span>
+          </div>
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 2</span><span class="tag portugues">Português</span></div>
+            <div><span class="label">Assunto:</span> Interpretação de texto + tipos e gêneros textuais</div>
+            <span class="file">conteudo-artigos/10-tipos-generos-textuais.md</span>
+          </div>
+          <table class="metric-table">
+            <tr><td>Questões feitas</td><td class="write-line"></td></tr>
+            <tr><td>Acertos</td><td></td></tr>
+            <tr><td>Erros</td><td></td></tr>
+            <tr><td>Percentual</td><td></td></tr>
+            <tr><td>Pendências</td><td></td></tr>
+          </table>
+        </div>
+      </article>
+
+      <article class="day-card">
+        <div class="day-head"><strong>Terça-feira</strong><span class="tag sus">SUS</span></div>
+        <div class="day-body">
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 1</span><span class="tag sus">SUS e Políticas de Saúde</span></div>
+            <div><span class="label">Assunto:</span> Princípios, diretrizes e organização do SUS</div>
+            <span class="file">conteudo-artigos/45-principios-diretrizes-sus.md</span>
+          </div>
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 2</span><span class="tag informatica">Informática</span></div>
+            <div><span class="label">Assunto:</span> Windows + gerenciamento de arquivos</div>
+            <span class="file">conteudo-artigos/13-sistema-operacional-windows.md, conteudo-artigos/20-gerenciamento-arquivos.md</span>
+          </div>
+          <table class="metric-table">
+            <tr><td>Questões feitas</td><td class="write-line"></td></tr>
+            <tr><td>Acertos</td><td></td></tr>
+            <tr><td>Erros</td><td></td></tr>
+            <tr><td>Percentual</td><td></td></tr>
+            <tr><td>Pendências</td><td></td></tr>
+          </table>
+        </div>
+      </article>
+
+      <article class="day-card">
+        <div class="day-head"><strong>Quarta-feira</strong><span class="tag logico">Lógico</span></div>
+        <div class="day-body">
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 1</span><span class="tag profissionais">Conhecimentos Profissionais</span></div>
+            <div><span class="label">Assunto:</span> Gestantes + aleitamento materno</div>
+            <span class="file">conteudo-artigos/33-acompanhamento-gestante.md, conteudo-artigos/37-aleitamento-materno.md</span>
+          </div>
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 2</span><span class="tag logico">Raciocínio Lógico</span></div>
+            <div><span class="label">Assunto:</span> Estruturas lógicas + conectivos lógicos</div>
+            <span class="file">conteudo-artigos/22-logica-proposicional.md, conteudo-artigos/23-conectivos-logicos.md</span>
+          </div>
+          <table class="metric-table">
+            <tr><td>Questões feitas</td><td class="write-line"></td></tr>
+            <tr><td>Acertos</td><td></td></tr>
+            <tr><td>Erros</td><td></td></tr>
+            <tr><td>Percentual</td><td></td></tr>
+            <tr><td>Pendências</td><td></td></tr>
+          </table>
+        </div>
+      </article>
+
+      <article class="day-card">
+        <div class="day-head"><strong>Quinta-feira</strong><span class="tag sus">PNAB</span></div>
+        <div class="day-body">
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 1</span><span class="tag sus">SUS e Políticas de Saúde</span></div>
+            <div><span class="label">Assunto:</span> PNAB</div>
+            <span class="file">conteudo-artigos/46-pnab.md</span>
+          </div>
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 2</span><span class="tag portugues">Português</span></div>
+            <div><span class="label">Assunto:</span> Ortografia oficial + acentuação gráfica</div>
+            <span class="file">conteudo-artigos/06-ortografia-oficial.md, conteudo-artigos/01-acentuacao-grafica.md</span>
+          </div>
+          <table class="metric-table">
+            <tr><td>Questões feitas</td><td class="write-line"></td></tr>
+            <tr><td>Acertos</td><td></td></tr>
+            <tr><td>Erros</td><td></td></tr>
+            <tr><td>Percentual</td><td></td></tr>
+            <tr><td>Pendências</td><td></td></tr>
+          </table>
+        </div>
+      </article>
+
+      <article class="day-card">
+        <div class="day-head"><strong>Sexta-feira</strong><span class="tag profissionais">Reforço</span></div>
+        <div class="day-body">
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 1</span><span class="tag profissionais">Conhecimentos Profissionais</span></div>
+            <div><span class="label">Assunto:</span> Dengue e arboviroses + doenças transmissíveis</div>
+            <span class="file">conteudo-artigos/39-dengue-arboviroses.md, conteudo-artigos/43-doencas-transmissiveis.md</span>
+          </div>
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 2</span><span class="tag neutral">Alternar</span></div>
+            <div><span class="label">Assunto:</span> <span class="blank"></span></div>
+            <span class="file">Arquivo: ________________________________________________</span>
+          </div>
+          <table class="metric-table">
+            <tr><td>Questões feitas</td><td class="write-line"></td></tr>
+            <tr><td>Acertos</td><td></td></tr>
+            <tr><td>Erros</td><td></td></tr>
+            <tr><td>Percentual</td><td></td></tr>
+            <tr><td>Pendências</td><td></td></tr>
+          </table>
+        </div>
+      </article>
+
+      <article class="day-card">
+        <div class="day-head"><strong>Sábado</strong><span class="tag profissionais">Saúde</span></div>
+        <div class="day-body">
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 1</span><span class="tag profissionais">Conhecimentos Profissionais</span></div>
+            <div><span class="label">Assunto:</span> Hipertensão e diabetes + cuidados domiciliares</div>
+            <span class="file">conteudo-artigos/35-hipertensao-diabetes.md, conteudo-artigos/44-cuidados-domiciliares.md</span>
+          </div>
+          <div class="study-block">
+            <div class="study-top"><span class="label">Disciplina 2</span><span class="tag sus">SUS e Políticas de Saúde</span></div>
+            <div><span class="label">Assunto:</span> Vigilância em saúde</div>
+            <span class="file">conteudo-artigos/38-vigilancia-saude.md</span>
+          </div>
+          <table class="metric-table">
+            <tr><td>Questões feitas</td><td class="write-line"></td></tr>
+            <tr><td>Acertos</td><td></td></tr>
+            <tr><td>Erros</td><td></td></tr>
+            <tr><td>Percentual</td><td></td></tr>
+            <tr><td>Pendências</td><td></td></tr>
+          </table>
+        </div>
+      </article>
+    </section>
+    <div class="footer-note">Ao final do dia: atualizar Trello, mover revisão e registrar erros no caderno.</div>
+  </main>
+
+  <main class="page">
+    <header>
+      <div>
+        <h1>Fechamento da Semana</h1>
+        <p class="subtitle">Domingo, simulado, erros recorrentes e planejamento da próxima semana.</p>
+      </div>
+      <div class="fields">
+        <div class="field"><strong>Semana:</strong><span class="blank"></span></div>
+        <div class="field"><strong>Nota geral:</strong><span class="blank"></span></div>
+        <div class="field"><strong>Total de questões:</strong><span class="blank"></span></div>
+        <div class="field"><strong>% geral:</strong><span class="blank"></span></div>
+      </div>
+    </header>
+
+    <section class="wide-grid">
+      <div class="section">
+        <div class="section-title"><span>Domingo - Simulado ou bloco grande de questões</span><span>Corrigir tudo no mesmo dia</span></div>
+        <table class="score-table">
+          <tr>
+            <th>Disciplina</th>
+            <th>Questões</th>
+            <th>Acertos</th>
+            <th>Erros</th>
+            <th>Percentual</th>
+            <th>Vai para reforço?</th>
+          </tr>
+          <tr><td>Português</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Informática</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Raciocínio Lógico</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Conhecimentos Profissionais</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>SUS e Políticas de Saúde</td><td></td><td></td><td></td><td></td><td></td></tr>
+        </table>
+      </div>
+
+      <div class="section">
+        <div class="section-title"><span>Regra de desempenho</span><span>Decisão rápida</span></div>
+        <table>
+          <tr><th>Acertos</th><th>Ação</th></tr>
+          <tr><td>0% a 59%</td><td>Voltar para teoria e refazer resumo</td></tr>
+          <tr><td>60% a 69%</td><td>Fazer mais questões comentadas</td></tr>
+          <tr><td>70% a 84%</td><td>Manter revisões programadas</td></tr>
+          <tr><td>85% ou mais</td><td>Fazer apenas manutenção</td></tr>
+        </table>
+        <div class="check-row"><span class="box"></span><span>Atualizar cartões no Trello</span></div>
+        <div class="check-row"><span class="box"></span><span>Mover assuntos abaixo de 70% para Reforço</span></div>
+        <div class="check-row"><span class="box"></span><span>Agendar revisões 24h, 7 dias e 30 dias</span></div>
+        <div class="check-row"><span class="box"></span><span>Montar cronograma da próxima semana</span></div>
+      </div>
+    </section>
+
+    <section class="notes">
+      <div class="note-box">
+        <h3>Erros que vão para o caderno</h3>
+      </div>
+      <div class="note-box">
+        <h3>Ajustes para a próxima semana</h3>
+      </div>
+      <div class="note-box">
+        <h3>Assuntos para reforço no Trello</h3>
+      </div>
+    </section>
+
+    <section class="notes">
+      <div class="section">
+        <div class="section-title"><span>Revisões pendentes</span></div>
+        <table>
+          <tr><th>Assunto</th><th>24h</th><th>7 dias</th><th>30 dias</th></tr>
+          <tr><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td></tr>
+        </table>
+      </div>
+      <div class="section">
+        <div class="section-title"><span>Entregas da semana</span></div>
+        <div style="padding: 7px;">
+          <div class="check-row"><span class="box"></span><span>Resumo curto no caderno</span></div>
+          <div class="check-row"><span class="box"></span><span>Lista de erros</span></div>
+          <div class="check-row"><span class="box"></span><span>Questões resolvidas</span></div>
+          <div class="check-row"><span class="box"></span><span>Revisões agendadas no Trello</span></div>
+        </div>
+      </div>
+      <div class="section">
+        <div class="section-title"><span>Próxima impressão</span></div>
+        <div style="padding: 7px;">
+          <div class="field"><strong>Data:</strong><span class="blank"></span></div>
+          <div class="field" style="margin-top: 6px;"><strong>Meta:</strong><span class="blank"></span></div>
+          <div class="field" style="margin-top: 6px;"><strong>Prioridade:</strong><span class="blank"></span></div>
+        </div>
+      </div>
+    </section>
+    <div class="footer-note">Regra de ouro: todo estudo precisa virar caderno, questões, erro corrigido ou revisão marcada.</div>
+  </main>
+</body>
+</html>
