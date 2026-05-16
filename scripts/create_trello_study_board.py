@@ -68,8 +68,9 @@ class TrelloClient:
             print(f"[dry-run] {method} {path} :: {name}")
             return {"id": fake_id, "name": name, "url": f"https://trello.com/dry-run/{fake_id}"}
 
-        data = urlencode(params).encode("utf-8")
-        request = Request(f"{API_BASE}{path}", data=data, method=method)
+        data = None if method == "GET" else urlencode(params).encode("utf-8")
+        query = f"?{urlencode(params)}" if method == "GET" else ""
+        request = Request(f"{API_BASE}{path}{query}", data=data, method=method)
         request.add_header("Content-Type", "application/x-www-form-urlencoded")
 
         try:

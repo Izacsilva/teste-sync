@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Modelo-Trello-ACS.md",
+                "file": "Cronograma-Estudos-Porto-Calvo-Franciele.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Modelo-Trello-ACS"
+              "title": "Cronograma-Estudos-Porto-Calvo-Franciele"
             }
           }
         ],
@@ -225,6 +225,8 @@
   },
   "active": "0731357dc462ef60",
   "lastOpenFiles": [
+    "scripts/update_trello_card_links.py",
+    "Modelo-Trello-ACS.md",
     "listas.png",
     "modelos de etiquetas.png",
     "scripts/__pycache__/create_trello_study_board.cpython-313.pyc",
@@ -234,7 +236,6 @@
     "scripts",
     "trello-estudos-acs.json",
     "Sistema-de-Estudos-ACS.md",
-    "Modelo-Trello-ACS.md",
     "Organização do Estudo.md",
     "Modelo-Cronograma-Semanal-Impresso.md",
     "Notas da aula de Javascript - depois juntar.md",
