@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cronograma-Estudos-Porto-Calvo-Franciele.md",
+                "file": "Cronograma-Obsidian-Ate-Prova-ACS-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cronograma-Estudos-Porto-Calvo-Franciele"
+              "title": "Cronograma-Obsidian-Ate-Prova-ACS-2026"
             }
           }
         ],
@@ -209,7 +209,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -225,6 +226,8 @@
   },
   "active": "0731357dc462ef60",
   "lastOpenFiles": [
+    "Cronograma-Estudos-Porto-Calvo-Franciele.md",
+    "Cronograma-Obsidian-Ate-Prova-ACS-2026.md",
     "Cronograma-Todas-Semanas-Impresso.html",
     "Cronograma-Semanal-Impresso-Template.html",
     "scripts/update_trello_card_links.py",
@@ -241,7 +244,6 @@
     "Organização do Estudo.md",
     "Modelo-Cronograma-Semanal-Impresso.md",
     "Notas da aula de Javascript - depois juntar.md",
-    "Cronograma-Estudos-Porto-Calvo-Franciele.md",
     "memoria-projeto.md",
     "conteudo-artigos/44-cuidados-domiciliares.md",
     "conteudo-artigos/43-doencas-transmissiveis.md",
