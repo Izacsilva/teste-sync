@@ -14,16 +14,15 @@
     "Concluido"
   ],
   "labels": [
-    { "name": "Portugues", "color": "blue" },
-    { "name": "Informatica", "color": "sky" },
-    { "name": "Raciocinio Logico", "color": "purple" },
-    { "name": "Conhecimentos Profissionais", "color": "green" },
-    { "name": "SUS e Politicas de Saude", "color": "red" },
-    { "name": "Alta prioridade", "color": "orange" },
-    { "name": "Reforco", "color": "yellow" },
-    { "name": "Lei seca", "color": "black" },
-    { "name": "Muitos erros", "color": "pink" },
-    { "name": "Revisao", "color": "lime" }
+    { "name": "Portugues", "color": "green" },
+    { "name": "Informatica", "color": "yellow" },
+    { "name": "Conhecimentos Profissionais", "color": "orange" },
+    { "name": "Raciocinio Logico", "color": "red" },
+    { "name": "SUS e Politicas de Saude", "color": "purple" },
+    { "name": "", "color": "blue" },
+    { "name": "Revisar 30 dias", "color": "sky" },
+    { "name": "Revisar 7 dias", "color": "lime" },
+    { "name": "Revisar 24h", "color": "pink" }
   ],
   "cards": [
     { "name": "Acentuacao grafica", "discipline": "Portugues", "weight": "10 questoes em Conhecimentos Gerais", "file": "conteudo-artigos/01-acentuacao-grafica.md", "priority": false },
