@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cronograma de Estudos ACS - Todas as Semanas</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #667085;
+      --line: #cfd6e4;
+      --soft: #f5f7fb;
+      --paper: #ffffff;
+      --brand: #1f6f54;
+      --portugues: #23784f;
+      --informatica: #9b7400;
+      --logico: #b4312a;
+      --profissionais: #be6b08;
+      --sus: #7d46a5;
+      --neutral: #475467;
+    }
+
+    @page {
+      size: A4 landscape;
+      margin: 10mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #e8edf5;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      line-height: 1.35;
+    }
+
+    .page {
+      width: 277mm;
+      min-height: 190mm;
+      margin: 16px auto;
+      padding: 10mm;
+      background: var(--paper);
+      box-shadow: 0 10px 28px rgba(20, 30, 45, 0.18);
+      page-break-after: always;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 1.2fr 1.8fr;
+      gap: 10px;
+      align-items: end;
+      border-bottom: 3px solid var(--brand);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.05;
+    }
+
+    h2 {
+      font-size: 15px;
+      color: var(--brand);
+    }
+
+    h3 {
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .field {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 24px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 4px 7px;
+    }
+
+    .field strong {
+      white-space: nowrap;
+    }
+
+    .blank {
+      flex: 1;
+      border-bottom: 1px solid #8d99aa;
+      min-height: 12px;
+    }
+
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      background: var(--soft);
+      border-bottom: 1px solid var(--line);
+      font-weight: 700;
+    }
+
+    .routine {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      padding: 8px;
+    }
+
+    .routine-item {
+      min-height: 48px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 6px;
+      background: #fff;
+    }
+
+    .routine-item b {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .tag {
+      display: inline-block;
+      border-radius: 4px;
+      padding: 2px 5px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 9px;
+      white-space: nowrap;
+    }
+
+    .portugues { background: var(--portugues); }
+    .informatica { background: var(--informatica); }
+    .logico { background: var(--logico); }
+    .profissionais { background: var(--profissionais); }
+    .sus { background: var(--sus); }
+    .neutral { background: var(--neutral); }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .day-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      break-inside: avoid;
+    }
+
+    .day-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 8px;
+      background: #edf7f2;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .day-head strong {
+      font-size: 13px;
+    }
+
+    .day-body {
+      padding: 7px 8px;
+    }
+
+    .study-block {
+      padding-bottom: 7px;
+      margin-bottom: 7px;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .study-block:last-of-type {
+      border-bottom: 0;
+      margin-bottom: 6px;
+    }
+
+    .study-top {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 4px;
+      min-height: 16px;
+    }
+
+    .label {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .file {
+      display: block;
+      margin-top: 3px;
+      color: #344054;
+      font-size: 9.5px;
+      overflow-wrap: anywhere;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 4px 5px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--soft);
+      font-size: 10px;
+    }
+
+    .metric-table td:first-child {
+      width: 42%;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .write-line {
+      min-height: 14px;
+    }
+
+    .wide-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 9px;
+      margin-top: 9px;
+    }
+
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 9px;
+    }
+
+    .note-box {
+      min-height: 105px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 7px;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          #fff 0,
+          #fff 17px,
+          #d9e0eb 18px
+        );
+    }
+
+    .note-box h3 {
+      background: #fff;
+      display: inline-block;
+      padding-right: 6px;
+    }
+
+    .check-row {
+      display: grid;
+      grid-template-columns: 14px 1fr;
+      gap: 5px;
+      align-items: start;
+      margin-top: 5px;
+    }
+
+    .box {
+      width: 11px;
+      height: 11px;
+      margin-top: 2px;
+      border: 1.5px solid #667085;
+      border-radius: 2px;
+    }
+
+    .score-table th,
+    .score-table td {
+      text-align: center;
+    }
+
+    .score-table th:first-child,
+    .score-table td:first-child {
+      text-align: left;
+    }
+
+    .footer-note {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 10px;
+      text-align: right;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    const weeks = [
+      {
+        number: 1,
+        goal: "Entrar no ritmo, cobrir bases de maior peso e organizar o Trello.",
+        days: [
+          day("Segunda-feira", "Profissionais", [
+            block("Conhecimentos Profissionais", "profissionais", "Cadastro de famílias + visitas domiciliares", "conteudo-artigos/32-visita-domiciliar.md"),
+            block("Português", "portugues", "Interpretação de texto + tipos e gêneros textuais", "conteudo-artigos/10-tipos-generos-textuais.md")
+          ]),
+          day("Terça-feira", "SUS", [
+            block("SUS e Políticas de Saúde", "sus", "Princípios, diretrizes e organização do SUS", "conteudo-artigos/45-principios-diretrizes-sus.md"),
+            block("Informática", "informatica", "Windows + gerenciamento de arquivos", "conteudo-artigos/13-sistema-operacional-windows.md, conteudo-artigos/20-gerenciamento-arquivos.md")
+          ]),
+          day("Quarta-feira", "Lógico", [
+            block("Conhecimentos Profissionais", "profissionais", "Gestantes + aleitamento materno", "conteudo-artigos/33-acompanhamento-gestante.md, conteudo-artigos/37-aleitamento-materno.md"),
+            block("Raciocínio Lógico", "logico", "Lógica proposicional + conectivos lógicos", "conteudo-artigos/22-logica-proposicional.md, conteudo-artigos/23-conectivos-logicos.md")
+          ]),
+          day("Quinta-feira", "PNAB", [
+            block("SUS e Políticas de Saúde", "sus", "PNAB", "conteudo-artigos/46-pnab.md"),
+            block("Português", "portugues", "Ortografia oficial + acentuação gráfica", "conteudo-artigos/06-ortografia-oficial.md, conteudo-artigos/01-acentuacao-grafica.md")
+          ]),
+          day("Sexta-feira", "Reforço", [
+            block("Conhecimentos Profissionais", "profissionais", "Dengue e arboviroses + doenças transmissíveis", "conteudo-artigos/39-dengue-arboviroses.md, conteudo-artigos/43-doencas-transmissiveis.md"),
+            block("Informática", "informatica", "Word e Excel", "conteudo-artigos/16-word-excel.md")
+          ]),
+          day("Sábado", "Saúde", [
+            block("Conhecimentos Profissionais", "profissionais", "Hipertensão e diabetes + cuidados domiciliares", "conteudo-artigos/35-hipertensao-diabetes.md, conteudo-artigos/44-cuidados-domiciliares.md"),
+            block("Conhecimentos Profissionais", "profissionais", "Vigilância em saúde", "conteudo-artigos/38-vigilancia-saude.md")
+          ])
+        ]
+      },
+      {
+        number: 2,
+        goal: "Completar bases de ACS, abrir RAS/vigilâncias e avançar em Português.",
+        days: [
+          day("Segunda-feira", "Profissionais", [
+            block("Conhecimentos Profissionais", "profissionais", "Papel do ACS no SUS + acompanhamento de crianças", "conteudo-artigos/31-papel-acs.md, conteudo-artigos/34-acompanhamento-crianca.md"),
+            block("Português", "portugues", "Concordância verbal e nominal", "conteudo-artigos/02-concordancia-verbal-nominal.md")
+          ]),
+          day("Terça-feira", "SUS", [
+            block("SUS e Políticas de Saúde", "sus", "Rede de Atenção à Saúde", "conteudo-artigos/47-rede-atencao-saude.md"),
+            block("Informática", "informatica", "Hardware e software + internet e navegação", "conteudo-artigos/12-hardware-software.md, conteudo-artigos/14-internet-navegacao.md")
+          ]),
+          day("Quarta-feira", "Lógico", [
+            block("Conhecimentos Profissionais", "profissionais", "Saúde do idoso + alimentação saudável", "conteudo-artigos/36-saude-idoso.md, conteudo-artigos/42-alimentacao-saudavel.md"),
+            block("Raciocínio Lógico", "logico", "Tabelas-verdade + equivalências lógicas", "conteudo-artigos/24-tabelas-verdade.md, conteudo-artigos/25-equivalencias-logicas.md")
+          ]),
+          day("Quinta-feira", "Vigilância", [
+            block("SUS e Políticas de Saúde", "sus", "Vigilância epidemiológica", "conteudo-artigos/48-vigilancia-epidemiologica.md"),
+            block("Português", "portugues", "Coesão e coerência textual + pontuação", "conteudo-artigos/03-coesao-coerencia.md, conteudo-artigos/07-pontuacao.md")
+          ]),
+          day("Sexta-feira", "Geral", [
+            block("Conhecimentos Profissionais", "profissionais", "Violência doméstica", "conteudo-artigos/40-violencia-domestica.md"),
+            block("Informática", "informatica", "Periféricos + teclas de atalho", "conteudo-artigos/17-perifericos.md, conteudo-artigos/21-teclas-atalho.md")
+          ]),
+          day("Sábado", "SUS", [
+            block("Conhecimentos Profissionais", "profissionais", "Saúde mental", "conteudo-artigos/41-saude-mental.md"),
+            block("SUS e Políticas de Saúde", "sus", "Vigilância sanitária", "conteudo-artigos/49-vigilancia-sanitaria.md")
+          ])
+        ]
+      },
+      {
+        number: 3,
+        goal: "Fechar assuntos restantes de Informática, SUS e Português; consolidar lógica.",
+        days: [
+          day("Segunda-feira", "Português", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão: ACS, visitas e família", "conteudo-artigos/31-papel-acs.md, conteudo-artigos/32-visita-domiciliar.md"),
+            block("Português", "portugues", "Emprego da crase + figuras de linguagem", "conteudo-artigos/04-emprego-crase.md, conteudo-artigos/05-figuras-linguagem.md")
+          ]),
+          day("Terça-feira", "SUS", [
+            block("SUS e Políticas de Saúde", "sus", "Humanização do SUS", "conteudo-artigos/50-humanizacao-sus.md"),
+            block("Informática", "informatica", "Segurança da informação + vírus e malware", "conteudo-artigos/15-seguranca-informacao.md, conteudo-artigos/19-virus-malware.md")
+          ]),
+          day("Quarta-feira", "Lógico", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão: criança, gestante e aleitamento", "conteudo-artigos/33-acompanhamento-gestante.md, conteudo-artigos/34-acompanhamento-crianca.md, conteudo-artigos/37-aleitamento-materno.md"),
+            block("Raciocínio Lógico", "logico", "Diagramas lógicos + análise combinatória", "conteudo-artigos/26-diagramas-logicos.md, conteudo-artigos/27-analise-combinatoria.md")
+          ]),
+          day("Quinta-feira", "Políticas", [
+            block("SUS e Políticas de Saúde", "sus", "Políticas Nacionais de Saúde", "conteudo-artigos/51-politicas-saude.md"),
+            block("Português", "portugues", "Regência verbal e nominal + significação das palavras", "conteudo-artigos/08-regencia-verbal-nominal.md, conteudo-artigos/09-significacao-palavras.md")
+          ]),
+          day("Sexta-feira", "Geral", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão: dengue, transmissíveis e crônicas", "conteudo-artigos/35-hipertensao-diabetes.md, conteudo-artigos/39-dengue-arboviroses.md, conteudo-artigos/43-doencas-transmissiveis.md"),
+            block("Informática + Lógico", "neutral", "Armazenamento em nuvem + porcentagem aplicada à lógica", "conteudo-artigos/18-armazenamento-nuvem.md, conteudo-artigos/28-porcentagem-logica.md")
+          ]),
+          day("Sábado", "Planejamento", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão: vigilância, saúde mental e alimentação", "conteudo-artigos/38-vigilancia-saude.md, conteudo-artigos/41-saude-mental.md, conteudo-artigos/42-alimentacao-saudavel.md"),
+            block("SUS e Políticas de Saúde", "sus", "Planejamento em saúde", "conteudo-artigos/52-planejamento-saude.md")
+          ])
+        ]
+      },
+      {
+        number: 4,
+        goal: "Fechar pendências do edital e começar revisão dirigida por erros.",
+        days: [
+          day("Segunda-feira", "Português", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão: cuidados domiciliares + visita domiciliar", "conteudo-artigos/44-cuidados-domiciliares.md, conteudo-artigos/32-visita-domiciliar.md"),
+            block("Português", "portugues", "Colocação pronominal + revisão de Português", "conteudo-artigos/11-colocacao-pronominal.md")
+          ]),
+          day("Terça-feira", "Revisão SUS", [
+            block("SUS e Políticas de Saúde", "sus", "Revisão: SUS, PNAB e RAS", "conteudo-artigos/45-principios-diretrizes-sus.md, conteudo-artigos/46-pnab.md, conteudo-artigos/47-rede-atencao-saude.md"),
+            block("Informática", "informatica", "Revisão: Windows, internet, Word e Excel", "conteudo-artigos/13-sistema-operacional-windows.md, conteudo-artigos/14-internet-navegacao.md, conteudo-artigos/16-word-excel.md")
+          ]),
+          day("Quarta-feira", "Lógico", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão: materno-infantil + idoso", "conteudo-artigos/33-acompanhamento-gestante.md, conteudo-artigos/34-acompanhamento-crianca.md, conteudo-artigos/36-saude-idoso.md"),
+            block("Raciocínio Lógico", "logico", "Sequências e problemas + negação de proposições", "conteudo-artigos/29-sequencias-problemas.md, conteudo-artigos/30-negao-proposicoes.md")
+          ]),
+          day("Quinta-feira", "Português", [
+            block("SUS e Políticas de Saúde", "sus", "Revisão: vigilâncias + planejamento", "conteudo-artigos/48-vigilancia-epidemiologica.md, conteudo-artigos/49-vigilancia-sanitaria.md, conteudo-artigos/52-planejamento-saude.md"),
+            block("Português", "portugues", "Bloco de questões: gramática e interpretação", "conteudo-artigos/01-acentuacao-grafica.md, conteudo-artigos/10-tipos-generos-textuais.md")
+          ]),
+          day("Sexta-feira", "Simulado", [
+            block("Conhecimentos Profissionais", "profissionais", "Bloco de questões: doenças, dengue e cuidados", "conteudo-artigos/39-dengue-arboviroses.md, conteudo-artigos/43-doencas-transmissiveis.md, conteudo-artigos/44-cuidados-domiciliares.md"),
+            block("Informática + Lógico", "neutral", "Bloco de questões: gerais", "conteudo-artigos/12-hardware-software.md, conteudo-artigos/24-tabelas-verdade.md")
+          ]),
+          day("Sábado", "Específicos", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão final de Conhecimentos Profissionais", "conteudo-artigos/31-papel-acs.md, conteudo-artigos/35-hipertensao-diabetes.md, conteudo-artigos/38-vigilancia-saude.md"),
+            block("SUS e Políticas de Saúde", "sus", "Revisão final de políticas do SUS", "conteudo-artigos/50-humanizacao-sus.md, conteudo-artigos/51-politicas-saude.md")
+          ])
+        ]
+      },
+      {
+        number: 5,
+        goal: "Consolidar, revisar erros, fazer simulados e manter apenas o que ainda está abaixo de 70%.",
+        days: [
+          day("Segunda-feira", "Erros", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão dos cards em Reforço: ACS e visitas", "Trello: Reforço + caderno de erros"),
+            block("Português", "portugues", "Revisão dos erros de Português", "Trello: Português abaixo de 70%")
+          ]),
+          day("Terça-feira", "Simulado", [
+            block("SUS e Políticas de Saúde", "sus", "Simulado dirigido: SUS, PNAB, RAS e vigilâncias", "conteudo-artigos/45-principios-diretrizes-sus.md a conteudo-artigos/52-planejamento-saude.md"),
+            block("Informática", "informatica", "Simulado dirigido: Informática", "conteudo-artigos/12-hardware-software.md a conteudo-artigos/21-teclas-atalho.md")
+          ]),
+          day("Quarta-feira", "Lógico", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão dos erros de Profissionais", "Trello: Conhecimentos Profissionais abaixo de 70%"),
+            block("Raciocínio Lógico", "logico", "Simulado dirigido: Raciocínio Lógico", "conteudo-artigos/22-logica-proposicional.md a conteudo-artigos/30-negao-proposicoes.md")
+          ]),
+          day("Quinta-feira", "Caderno", [
+            block("SUS e Políticas de Saúde", "sus", "Reescrever resumos fracos de SUS", "Caderno + Trello: Revisão"),
+            block("Português", "portugues", "Reescrever resumos fracos de Português", "Caderno + Trello: Revisão")
+          ]),
+          day("Sexta-feira", "Prova", [
+            block("Conhecimentos Profissionais", "profissionais", "Revisão rápida dos tópicos de maior peso", "Caderno: mapas mentais e erros recorrentes"),
+            block("Informática + Lógico", "neutral", "Revisão rápida de fórmulas, atalhos e pegadinhas", "Caderno: mapas mentais e erros recorrentes")
+          ]),
+          day("Sábado", "Fechamento", [
+            block("Simulado Geral", "neutral", "Simulado completo de 50 questões", "Cronometrar e corrigir no mesmo dia"),
+            block("Correção", "neutral", "Atualizar Trello, marcar revisões e listar últimos reforços", "Trello: Revisar 24h, Revisar 7 dias, Revisar 30 dias")
+          ])
+        ]
+      }
+    ];
+
+    function day(name, focus, blocks) {
+      return { name, focus, blocks };
+    }
+
+    function block(discipline, kind, subject, file) {
+      return { discipline, kind, subject, file };
+    }
+
+    function routine() {
+      return `
+        <section class="section">
+          <div class="section-title">
+            <span>Rotina padrão de 3 horas</span>
+            <span>Teoria curta + caderno + questões + revisão</span>
+          </div>
+          <div class="routine">
+            <div class="routine-item"><b>10 min</b>Revisão rápida do dia anterior</div>
+            <div class="routine-item"><b>1h20</b>Disciplina 1: teoria, anotações e 10 questões</div>
+            <div class="routine-item"><b>10 min</b>Pausa total</div>
+            <div class="routine-item"><b>1h10</b>Disciplina 2: teoria, anotações e 10 questões</div>
+            <div class="routine-item"><b>10 min</b>Marcar erros, pendências e revisões</div>
+          </div>
+        </section>
+      `;
+    }
+
+    function header(title, subtitle, goal = "") {
+      return `
+        <header>
+          <div>
+            <h1>${title}</h1>
+            <p class="subtitle">${subtitle}</p>
+          </div>
+          <div class="fields">
+            <div class="field"><strong>Semana:</strong><span class="blank"></span></div>
+            <div class="field"><strong>Meta:</strong><span>${goal}</span></div>
+            <div class="field"><strong>Início:</strong><span class="blank"></span></div>
+            <div class="field"><strong>Fim:</strong><span class="blank"></span></div>
+          </div>
+        </header>
+      `;
+    }
+
+    function metricsTable() {
+      return `
+        <table class="metric-table">
+          <tr><td>Questões feitas</td><td class="write-line"></td></tr>
+          <tr><td>Acertos</td><td></td></tr>
+          <tr><td>Erros</td><td></td></tr>
+          <tr><td>Percentual</td><td></td></tr>
+          <tr><td>Pendências</td><td></td></tr>
+        </table>
+      `;
+    }
+
+    function renderDay(item) {
+      const blocks = item.blocks.map((study, index) => `
+        <div class="study-block">
+          <div class="study-top">
+            <span class="label">Disciplina ${index + 1}</span>
+            <span class="tag ${study.kind}">${study.discipline}</span>
+          </div>
+          <div><span class="label">Assunto:</span> ${study.subject}</div>
+          <span class="file">${study.file}</span>
+        </div>
+      `).join("");
+
+      return `
+        <article class="day-card">
+          <div class="day-head"><strong>${item.name}</strong><span class="tag neutral">${item.focus}</span></div>
+          <div class="day-body">
+            ${blocks}
+            ${metricsTable()}
+          </div>
+        </article>
+      `;
+    }
+
+    function renderWeek(week) {
+      return `
+        <main class="page">
+          ${header(`Semana ${week.number} - Cronograma ACS`, "Porto Calvo - rotina impressa para execução, revisão e controle de desempenho.", week.goal)}
+          ${routine()}
+          <section class="days-grid">
+            ${week.days.map(renderDay).join("")}
+          </section>
+          <div class="footer-note">Ao final do dia: atualizar Trello, mover revisão e registrar erros no caderno.</div>
+        </main>
+        ${renderClosing(week)}
+      `;
+    }
+
+    function renderClosing(week) {
+      return `
+        <main class="page">
+          ${header(`Semana ${week.number} - Fechamento`, "Domingo, simulado, erros recorrentes e planejamento da próxima semana.", week.goal)}
+          <section class="wide-grid">
+            <div class="section">
+              <div class="section-title"><span>Domingo - Simulado ou bloco grande de questões</span><span>Corrigir tudo no mesmo dia</span></div>
+              <table class="score-table">
+                <tr>
+                  <th>Disciplina</th>
+                  <th>Questões</th>
+                  <th>Acertos</th>
+                  <th>Erros</th>
+                  <th>Percentual</th>
+                  <th>Vai para reforço?</th>
+                </tr>
+                <tr><td>Português</td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Informática</td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Raciocínio Lógico</td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Conhecimentos Profissionais</td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>SUS e Políticas de Saúde</td><td></td><td></td><td></td><td></td><td></td></tr>
+              </table>
+            </div>
+
+            <div class="section">
+              <div class="section-title"><span>Regra de desempenho</span><span>Decisão rápida</span></div>
+              <table>
+                <tr><th>Acertos</th><th>Ação</th></tr>
+                <tr><td>0% a 59%</td><td>Voltar para teoria e refazer resumo</td></tr>
+                <tr><td>60% a 69%</td><td>Fazer mais questões comentadas</td></tr>
+                <tr><td>70% a 84%</td><td>Manter revisões programadas</td></tr>
+                <tr><td>85% ou mais</td><td>Fazer apenas manutenção</td></tr>
+              </table>
+              <div class="check-row"><span class="box"></span><span>Atualizar cartões no Trello</span></div>
+              <div class="check-row"><span class="box"></span><span>Mover assuntos abaixo de 70% para Reforço</span></div>
+              <div class="check-row"><span class="box"></span><span>Agendar revisões 24h, 7 dias e 30 dias</span></div>
+              <div class="check-row"><span class="box"></span><span>Montar cronograma da próxima semana</span></div>
+            </div>
+          </section>
+
+          <section class="notes">
+            <div class="note-box"><h3>Erros que vão para o caderno</h3></div>
+            <div class="note-box"><h3>Ajustes para a próxima semana</h3></div>
+            <div class="note-box"><h3>Assuntos para reforço no Trello</h3></div>
+          </section>
+
+          <section class="notes">
+            <div class="section">
+              <div class="section-title"><span>Revisões pendentes</span></div>
+              <table>
+                <tr><th>Assunto</th><th>24h</th><th>7 dias</th><th>30 dias</th></tr>
+                <tr><td></td><td></td><td></td><td></td></tr>
+                <tr><td></td><td></td><td></td><td></td></tr>
+                <tr><td></td><td></td><td></td><td></td></tr>
+                <tr><td></td><td></td><td></td><td></td></tr>
+              </table>
+            </div>
+            <div class="section">
+              <div class="section-title"><span>Entregas da semana</span></div>
+              <div style="padding: 7px;">
+                <div class="check-row"><span class="box"></span><span>Resumo curto no caderno</span></div>
+                <div class="check-row"><span class="box"></span><span>Lista de erros</span></div>
+                <div class="check-row"><span class="box"></span><span>Questões resolvidas</span></div>
+                <div class="check-row"><span class="box"></span><span>Revisões agendadas no Trello</span></div>
+              </div>
+            </div>
+            <div class="section">
+              <div class="section-title"><span>Próxima impressão</span></div>
+              <div style="padding: 7px;">
+                <div class="field"><strong>Data:</strong><span class="blank"></span></div>
+                <div class="field" style="margin-top: 6px;"><strong>Meta:</strong><span class="blank"></span></div>
+                <div class="field" style="margin-top: 6px;"><strong>Prioridade:</strong><span class="blank"></span></div>
+              </div>
+            </div>
+          </section>
+          <div class="footer-note">Regra de ouro: todo estudo precisa virar caderno, questões, erro corrigido ou revisão marcada.</div>
+        </main>
+      `;
+    }
+
+    document.getElementById("app").innerHTML = weeks.map(renderWeek).join("");
+  </script>
+</body>
+</html>
