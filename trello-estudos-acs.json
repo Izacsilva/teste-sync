@@ -4,14 +4,11 @@
   "lists": [
     "Edital Completo",
     "Estudar Esta Semana",
-    "Hoje",
-    "Fazendo",
-    "Revisar 24h",
-    "Revisar 7 dias",
-    "Revisar 30 dias",
-    "Reforco",
-    "Simulados",
-    "Concluido"
+    "Estudo Hoje",
+    "Revisão",
+    "Reforço",
+    "Simulado",
+    "Arquivar"
   ],
   "labels": [
     { "name": "Portugues", "color": "green" },
