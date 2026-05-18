@@ -124,7 +124,19 @@ class TrelloClient:
         params["token"] = self.token
 
         if self.dry_run:
-            return {}
+            if "lists" in path:
+                return [
+                    {"name": "Edital Completo", "id": "list-001"},
+                    {"name": "Estudar Esta Semana", "id": "list-002"},
+                    {"name": "Estudo Hoje", "id": "list-003"},
+                    {"name": "Revisão", "id": "list-004"},
+                    {"name": "Reforço", "id": "list-005"},
+                    {"name": "Simulado", "id": "list-006"},
+                    {"name": "Arquivar", "id": "list-007"},
+                ]
+            elif "cards" in path:
+                return []  # Will be fetched from real API
+            return []
 
         from urllib.error import HTTPError, URLError
         from urllib.parse import urlencode
