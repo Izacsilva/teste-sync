@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -223,9 +223,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0731357dc462ef60",
+  "active": "345d98af8dbccdcc",
   "lastOpenFiles": [
     "Cronograma-Estudos-Porto-Calvo-Franciele.md",
+    "Automacao-Trello-ACS.md",
     "Cronograma-Obsidian-Ate-Prova-ACS-2026.md",
     "memoria-projeto.md",
     "Modelo-Cronograma-Semanal-Impresso.md",
@@ -235,7 +236,6 @@
     "Sistema-de-Estudos-ACS.md",
     "scripts/move_today_to_study_now.py",
     "scripts/move_week1_to_study_list.py",
-    "Automacao-Trello-ACS.md",
     "Cronograma-Todas-Semanas-Impresso.html",
     "Cronograma-Semanal-Impresso-Template.html",
     "scripts/update_trello_card_links.py",
