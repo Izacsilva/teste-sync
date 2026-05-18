@@ -223,8 +223,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "345d98af8dbccdcc",
+  "active": "11f07f5e5ad2cee6",
   "lastOpenFiles": [
+    "scripts/send_week1_to_trello.py",
     "Modelo-Cronograma-Semanal-Impresso.md",
     "Organização do Estudo.md",
     "Cronograma-Estudos-Porto-Calvo-Franciele.md",
