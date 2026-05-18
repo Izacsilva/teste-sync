@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Organização do Estudo.md",
+                "file": "Cronograma-Obsidian-Ate-Prova-ACS-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Organização do Estudo"
+              "title": "Cronograma-Obsidian-Ate-Prova-ACS-2026"
             }
           },
           {
@@ -225,14 +225,14 @@
   },
   "active": "345d98af8dbccdcc",
   "lastOpenFiles": [
+    "Modelo-Cronograma-Semanal-Impresso.md",
+    "Organização do Estudo.md",
     "Cronograma-Estudos-Porto-Calvo-Franciele.md",
     "Automacao-Trello-ACS.md",
     "Cronograma-Obsidian-Ate-Prova-ACS-2026.md",
     "memoria-projeto.md",
-    "Modelo-Cronograma-Semanal-Impresso.md",
     "Modelo-Trello-ACS.md",
     "Notas da aula de Javascript - depois juntar.md",
-    "Organização do Estudo.md",
     "Sistema-de-Estudos-ACS.md",
     "scripts/move_today_to_study_now.py",
     "scripts/move_week1_to_study_list.py",
