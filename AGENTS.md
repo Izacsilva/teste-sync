@@ -51,13 +51,31 @@ Usar os nomes exatos do `trello-estudos-acs.json`:
 ## Comandos Aceitos
 
 ```bash
-# Não fazer isso:
-python scripts/move_week1_to_study_list.py  # Cria cards novos!
+# Mover cards da semana para "Estudar Esta Semana":
+python scripts/move_week_to_study_list.py --week 2
 
-# Fazer isso:
+# Mover cards específicos para uma lista:
 python scripts/move_cards_to_list.py --list "Estudar Esta Semana" --cards "card1,card2"
-# Este script verifica duplicados e move cards existentes
+
+# NÃO fazer isso:
+python scripts/send_week1_to_trello.py  # CRIA duplicados!
 ```
+
+## Skill do OpenCode
+
+Uma skill está disponível para facilitar o gerenciamento:
+
+**Invocar:** `/trello semana <N>` - move os cards da semana N para "Estudar Esta Semana"
+
+```bash
+# Exemplo de uso via skill:
+/trello semana 1    # Move cards da semana 1
+/trello semana 2    # Move cards da semana 2
+/trello hoje        # Move cards de hoje
+/trello mover card1,card2 --para Revisão
+```
+
+**Arquivo da skill:** `.config/opencode/superpowers/skills/trello-study/SKILL.md`
 
 ## Checklist Antes de Enviar ao Trello
 
