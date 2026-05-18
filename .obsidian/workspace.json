@@ -225,6 +225,10 @@
   },
   "active": "11f07f5e5ad2cee6",
   "lastOpenFiles": [
+    "scripts/delete_duplicates.py",
+    "scripts/cleanup_duplicates.py",
+    "scripts/move_cards_to_list.py",
+    "AGENTS.md",
     "scripts/send_week1_to_trello.py",
     "Modelo-Cronograma-Semanal-Impresso.md",
     "Organização do Estudo.md",
@@ -244,9 +248,6 @@
     "modelos de etiquetas.png",
     "scripts/__pycache__/create_trello_study_board.cpython-313.pyc",
     "scripts/__pycache__",
-    "scripts/create_trello_study_board.py",
-    "scripts",
-    "trello-estudos-acs.json",
     "conteudo-artigos/44-cuidados-domiciliares.md",
     "conteudo-artigos/43-doencas-transmissiveis.md",
     "conteudo-artigos/42-alimentacao-saudavel.md",
@@ -261,7 +262,6 @@
     "conteudo-artigos/51-politicas-saude.md",
     "conteudo-artigos/34-acompanhamento-crianca.md",
     "conteudo-artigos/50-humanizacao-sus.md",
-    "conteudo-artigos/33-acompanhamento-gestante.md",
-    "conteudo-artigos/49-vigilancia-sanitaria.md"
+    "conteudo-artigos/33-acompanhamento-gestante.md"
   ]
 }
