@@ -225,6 +225,7 @@
   },
   "active": "0731357dc462ef60",
   "lastOpenFiles": [
+    "scripts/move_week1_to_study_list.py",
     "Cronograma-Estudos-Porto-Calvo-Franciele.md",
     "Sistema-de-Estudos-ACS.md",
     "Organização do Estudo.md",
@@ -260,7 +261,6 @@
     "conteudo-artigos/50-humanizacao-sus.md",
     "conteudo-artigos/33-acompanhamento-gestante.md",
     "conteudo-artigos/49-vigilancia-sanitaria.md",
-    "conteudo-artigos/48-vigilancia-epidemiologica.md",
     "conteudo-artigos"
   ]
 }
