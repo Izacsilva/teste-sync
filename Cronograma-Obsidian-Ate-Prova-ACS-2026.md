@@ -22,13 +22,13 @@ Chegar em 01/11/2026 com:
 
 ## Rotina Padrao de Estudo
 
-| Bloco | Tempo | Atividade |
-|---|---:|---|
+| Bloco           |  Tempo | Atividade                                                  |
+| --------------- | -----: | ---------------------------------------------------------- |
 | Revisao inicial | 10 min | Revisar mapas mentais, flashcards ou erros do dia anterior |
-| Disciplina 1 | 1h20 | Teoria curta + anotacoes no caderno + 10 questoes |
-| Pausa | 10 min | Pausa total |
-| Disciplina 2 | 1h10 | Teoria curta + anotacoes no caderno + 10 questoes |
-| Fechamento | 10 min | Corrigir, registrar erros e atualizar Trello |
+| Disciplina 1    |   1h20 | Teoria curta + anotacoes no caderno + 10 questoes          |
+| Pausa           | 10 min | Pausa total                                                |
+| Disciplina 2    |   1h10 | Teoria curta + anotacoes no caderno + 10 questoes          |
+| Fechamento      | 10 min | Corrigir, registrar erros e atualizar Trello               |
 
 ---
 
